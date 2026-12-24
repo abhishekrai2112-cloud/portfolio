@@ -28,7 +28,9 @@
         <a href="#credentials" class="hover:text-sky-400 transition">Certifications</a>
         <a href="#contact" class="bg-sky-600 hover:bg-sky-500 text-white px-4 py-2 rounded-lg transition font-medium">Contact</a>
       </div>
-      <button id="menuBtn" class="md:hidden text-slate-200 text-xl"><i class="fa-solid fa-bars"></i></button>
+      <button id="menuBtn" class="md:hidden text-slate-200 text-xl" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
     </div>
     <div id="mobileMenu" class="hidden md:hidden px-6 pb-4 space-y-2 text-sm text-slate-200 bg-slate-950/95 border-t border-slate-800">
       <a href="#about" class="block py-1">About</a>
@@ -285,52 +287,60 @@
   <section id="credentials" class="py-20 px-6 max-w-6xl mx-auto">
     <h2 class="text-3xl font-bold text-white mb-8">Certifications, Education & Awards</h2>
     <div class="grid md:grid-cols-2 gap-10">
+
+      <!-- Left Column: Certifications with Images -->
       <div>
         <h3 class="text-xl font-semibold text-sky-400 mb-5"><i class="fa-solid fa-certificate mr-2"></i>Verified Certifications</h3>
-        <div class="space-y-4">
-          <div class="glass rounded-xl p-5 border-sky-500/30">
-            <div class="flex items-start justify-between gap-2">
-              <div>
-                <p class="font-semibold text-white">Claude Certified Associate – Foundations</p>
-                <p class="text-xs text-slate-400 mt-1">Anthropic • Issued Dec 2026 • Expires Dec 2027</p>
-                <p class="text-xs text-slate-300 mt-2">GenAI, prompt engineering, AI-assisted data & analytics foundations.</p>
-              </div>
-              <span class="text-xs px-2 py-1 rounded bg-sky-500/20 text-sky-300 shrink-0">AI / GenAI</span>
-            </div>
-            <a href="https://github.com/abhishekrai2112-cloud" target="_blank" class="inline-block mt-3 text-xs text-sky-400 hover:underline">Show Credential <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i></a>
-          </div>
+        <div class="space-y-6">
 
-          <div class="glass rounded-xl p-5">
+          <!-- AZ-900 -->
+          <div class="glass rounded-xl p-5 border-sky-500/30">
             <div class="flex items-start justify-between gap-2">
               <div>
                 <p class="font-semibold text-white">Microsoft Certified: Azure Fundamentals (AZ-900)</p>
                 <p class="text-xs text-slate-400 mt-1">Microsoft • Issued Sep 2026</p>
                 <p class="text-xs text-emerald-400 mt-1">Credential ID: B7138606CB7E0E1C</p>
-                <p class="text-xs text-slate-300 mt-2">Azure cloud concepts, security, governance & core services.</p>
               </div>
               <span class="text-xs px-2 py-1 rounded bg-emerald-500/20 text-emerald-300 shrink-0">Azure</span>
             </div>
+            <img src="assets/certs/az900-cert.png" alt="Microsoft Certified Azure Fundamentals AZ-900 Certificate" class="mt-4 rounded-lg border border-slate-700 w-full bg-white p-1" />
           </div>
 
+          <!-- Claude Certified Associate -->
+          <div class="glass rounded-xl p-5">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <p class="font-semibold text-white">Claude Certified Associate – Foundations</p>
+                <p class="text-xs text-slate-400 mt-1">Anthropic • Issued Dec 2026 • Expires Dec 2027</p>
+                <p class="text-xs text-slate-300 mt-2">GenAI, prompt engineering & AI-assisted data foundations.</p>
+              </div>
+              <span class="text-xs px-2 py-1 rounded bg-sky-500/20 text-sky-300 shrink-0">AI / GenAI</span>
+            </div>
+            <img src="assets/certs/claude-cert.png" alt="Claude Certified Associate Foundations Certificate" class="mt-4 rounded-lg border border-slate-700 w-full bg-white p-1" />
+          </div>
+
+          <!-- Power BI -->
           <div class="glass rounded-xl p-5">
             <div class="flex items-start justify-between gap-2">
               <div>
                 <p class="font-semibold text-white">Microsoft Certified: Power BI Data Analyst Associate</p>
                 <p class="text-xs text-slate-400 mt-1">Microsoft • Issued Mar 2025</p>
                 <p class="text-xs text-emerald-400 mt-1">Credential ID: 50A9BBE7A9B9A447</p>
-                <p class="text-xs text-slate-300 mt-2">DAX, data modeling, dashboarding & enterprise BI delivery.</p>
               </div>
               <span class="text-xs px-2 py-1 rounded bg-amber-500/20 text-amber-300 shrink-0">BI</span>
             </div>
+            <img src="assets/certs/powerbi-cert.png" alt="Microsoft Power BI Data Analyst Associate Certificate" class="mt-4 rounded-lg border border-slate-700 w-full bg-white p-1" />
           </div>
 
           <div class="glass rounded-xl p-5 border-sky-500/30">
             <p class="font-semibold text-sky-400">In Progress: DP-203 & Databricks Data Engineer Associate</p>
             <p class="text-xs text-slate-400 mt-1">Targeting advanced modern cloud data engineering validation</p>
           </div>
+
         </div>
       </div>
 
+      <!-- Right Column: Education & Awards -->
       <div>
         <h3 class="text-xl font-semibold text-sky-400 mb-5"><i class="fa-solid fa-graduation-cap mr-2"></i>Education & Awards</h3>
         <div class="space-y-4">
@@ -351,6 +361,7 @@
           </div>
         </div>
       </div>
+
     </div>
   </section>
 
