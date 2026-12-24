@@ -4,23 +4,49 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Abhishek Omnarayan Rai | Senior Data Engineer & MSBI/Azure Databricks Manager</title>
-  <meta name="description" content="Senior Data Engineer & Analytics Manager with 12+ years in MSBI (SSIS/SSAS/SSRS), Azure Data Factory, Databricks & Power BI across Banking, Healthcare & Retail. Open to India, UAE, Europe & UK." />
+  <meta name="description" content="Senior Data Engineer & Analytics Manager with 12+ years in MSBI (SSIS/SSAS/SSRS), Azure Data Factory, Databricks & Power BI across Banking, Healthcare & Retail." />
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <style>
-    body { background-color: #070b14; color: #e2e8f0; font-family: 'Inter', sans-serif; }
-    .glass { background: rgba(15, 23, 42, 0.78); backdrop-filter: blur(12px); border: 1px solid rgba(148, 163, 184, 0.16); }
-    .glow { box-shadow: 0 0 40px rgba(14, 165, 233, 0.14); }
+    body {
+      background-color: #060a13;
+      color: #e2e8f0;
+      font-family: 'Inter', sans-serif;
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(14, 165, 233, 0.12), transparent 30%),
+        radial-gradient(circle at 85% 30%, rgba(56, 189, 248, 0.08), transparent 35%);
+      background-attachment: fixed;
+    }
+    .glass {
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+    }
+    .glass:hover {
+      border-color: rgba(56, 189, 248, 0.35);
+    }
+    .glow { box-shadow: 0 0 35px rgba(14, 165, 233, 0.14); }
+    .cert-thumb {
+      height: 150px;
+      width: 100%;
+      object-fit: contain;
+      background: #ffffff;
+      padding: 6px;
+      border-radius: 0.5rem;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+    .cert-thumb:hover { transform: scale(1.02); }
   </style>
 </head>
 <body class="antialiased selection:bg-sky-500 selection:text-white">
 
   <!-- Navbar -->
   <nav class="fixed top-0 w-full z-50 glass">
-    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-      <a href="#" class="text-lg font-bold text-white">Abhishek <span class="text-sky-400">Rai</span></a>
-      <div class="hidden md:flex items-center gap-5 text-sm text-slate-300">
+    <div class="max-w-7xl mx-auto px-6 py-3.5 flex items-center justify-between">
+      <a href="#" class="text-lg font-bold text-white tracking-tight">Abhishek <span class="text-sky-400">Rai</span></a>
+      <div class="hidden md:flex items-center gap-6 text-sm text-slate-300">
         <a href="#about" class="hover:text-sky-400 transition">About</a>
         <a href="#stack" class="hover:text-sky-400 transition">MSBI & Stack</a>
         <a href="#projects" class="hover:text-sky-400 transition">Projects</a>
@@ -43,39 +69,39 @@
   </nav>
 
   <!-- Hero -->
-  <section class="pt-32 pb-16 px-6 max-w-6xl mx-auto">
-    <div class="grid md:grid-cols-3 gap-10 items-center">
-      <div class="md:col-span-2 space-y-6">
+  <section class="pt-28 pb-14 px-6 max-w-7xl mx-auto">
+    <div class="grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-8 space-y-5">
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-400 text-xs font-semibold uppercase tracking-wider">
           <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
           Mumbai, India • Open to India | UAE • Germany • Netherlands • Ireland • UK
         </div>
-        <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight">
           Senior Data Engineer & <span class="text-sky-400">Analytics Manager</span>
         </h1>
-        <p class="text-lg text-slate-300 max-w-2xl leading-relaxed">
+        <p class="text-base md:text-lg text-slate-300 max-w-3xl leading-relaxed">
           12+ years of experience bridging <strong>Legacy MSBI (SQL Server, SSIS, SSAS, SSRS, Power BI)</strong> and <strong>Modern Azure Databricks Lakehouse</strong> architectures across Banking, Healthcare & Retail.
         </p>
         <div class="flex flex-wrap gap-3 pt-2">
-          <a href="#contact" class="bg-sky-600 hover:bg-sky-500 text-white px-5 py-3 rounded-xl font-semibold transition shadow-lg shadow-sky-600/20">
+          <a href="#contact" class="bg-sky-600 hover:bg-sky-500 text-white px-5 py-2.5 rounded-xl font-semibold transition shadow-lg shadow-sky-600/20 text-sm">
             <i class="fa-solid fa-paper-plane mr-2"></i>Connect
           </a>
-          <a href="https://www.linkedin.com/in/abhishek-omnarayan-rai-318931183" target="_blank" class="glass hover:border-sky-500/50 px-5 py-3 rounded-xl font-semibold transition">
+          <a href="https://www.linkedin.com/in/abhishek-omnarayan-rai-318931183" target="_blank" class="glass px-5 py-2.5 rounded-xl font-semibold transition text-sm">
             <i class="fa-brands fa-linkedin mr-2 text-sky-400"></i>LinkedIn
           </a>
-          <a href="https://github.com/abhishekrai2112-cloud" target="_blank" class="glass hover:border-sky-500/50 px-5 py-3 rounded-xl font-semibold transition">
+          <a href="https://github.com/abhishekrai2112-cloud" target="_blank" class="glass px-5 py-2.5 rounded-xl font-semibold transition text-sm">
             <i class="fa-brands fa-github mr-2 text-white"></i>GitHub
           </a>
-          <a href="assets/Abhishek_Rai_Resume.pdf" target="_blank" class="glass hover:border-sky-500/50 px-5 py-3 rounded-xl font-semibold transition">
+          <a href="assets/Abhishek_Rai_Resume.pdf" target="_blank" class="glass px-5 py-2.5 rounded-xl font-semibold transition text-sm">
             <i class="fa-solid fa-file-pdf mr-2 text-rose-400"></i>Resume
           </a>
         </div>
       </div>
 
-      <!-- Snapshot -->
-      <div class="glass rounded-2xl p-6 glow space-y-4">
-        <h3 class="text-sm font-semibold uppercase tracking-wider text-sky-400">Quick Snapshot</h3>
-        <div class="space-y-3 text-sm">
+      <!-- Quick Snapshot -->
+      <div class="lg:col-span-4 glass rounded-2xl p-5 glow space-y-3">
+        <h3 class="text-xs font-semibold uppercase tracking-wider text-sky-400">Quick Snapshot</h3>
+        <div class="space-y-2.5 text-sm">
           <div class="flex justify-between border-b border-slate-800 pb-2">
             <span class="text-slate-400">Experience</span>
             <span class="font-semibold text-white">12+ Years</span>
@@ -89,7 +115,7 @@
             <span class="font-semibold text-white">MSBI → Azure Databricks</span>
           </div>
           <div class="flex justify-between border-b border-slate-800 pb-2">
-            <span class="text-slate-400">Base Location</span>
+            <span class="text-slate-400">Location</span>
             <span class="font-semibold text-white">Mumbai, India</span>
           </div>
           <div class="flex justify-between border-b border-slate-800 pb-2">
@@ -101,45 +127,47 @@
             <span class="font-semibold text-white">90 Days (Buyout Open)</span>
           </div>
           <div class="flex justify-between">
-            <span class="text-slate-400">Visa</span>
-            <span class="font-semibold text-amber-400">Sponsorship Required (Intl.)</span>
+            <span class="text-slate-400">Visa (Intl.)</span>
+            <span class="font-semibold text-amber-400">Sponsorship Required</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Impact Strip -->
-  <section class="py-8 border-y border-slate-800/80 bg-slate-900/30">
-    <div class="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+  <!-- Impact Metrics Strip -->
+  <section class="py-6 border-y border-slate-800/80 bg-slate-900/40">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
       <div>
-        <p class="text-3xl font-extrabold text-sky-400">12+</p>
-        <p class="text-xs text-slate-400 uppercase tracking-wider mt-1">Years Enterprise Delivery</p>
+        <p class="text-2xl md:text-3xl font-extrabold text-sky-400">12+</p>
+        <p class="text-[11px] text-slate-400 uppercase tracking-wider mt-1">Years Enterprise Delivery</p>
       </div>
       <div>
-        <p class="text-3xl font-extrabold text-sky-400">MSBI + Cloud</p>
-        <p class="text-xs text-slate-400 uppercase tracking-wider mt-1">SSIS • SSAS • ADF • Databricks</p>
+        <p class="text-2xl md:text-3xl font-extrabold text-sky-400">MSBI + Cloud</p>
+        <p class="text-[11px] text-slate-400 uppercase tracking-wider mt-1">SSIS • SSAS • ADF • Databricks</p>
       </div>
       <div>
-        <p class="text-3xl font-extrabold text-sky-400">3 Domains</p>
-        <p class="text-xs text-slate-400 uppercase tracking-wider mt-1">Banking • Healthcare • Retail</p>
+        <p class="text-2xl md:text-3xl font-extrabold text-sky-400">3 Domains</p>
+        <p class="text-[11px] text-slate-400 uppercase tracking-wider mt-1">Banking • Healthcare • Retail</p>
       </div>
       <div>
-        <p class="text-3xl font-extrabold text-sky-400">2 Awards</p>
-        <p class="text-xs text-slate-400 uppercase tracking-wider mt-1">Client Appreciation & Great Work</p>
+        <p class="text-2xl md:text-3xl font-extrabold text-sky-400">2 Awards</p>
+        <p class="text-[11px] text-slate-400 uppercase tracking-wider mt-1">Client Appreciation & Great Work</p>
       </div>
     </div>
   </section>
 
   <!-- About -->
-  <section id="about" class="py-20 px-6 max-w-6xl mx-auto">
-    <h2 class="text-3xl font-bold text-white mb-3">MSBI-to-Cloud Modernization Specialist</h2>
-    <p class="text-slate-400 max-w-3xl mb-10">
-      Enterprises run mission-critical MSBI (SSIS/SSAS/SSRS) and SQL Server warehouses. My strength is understanding legacy complexity and migrating it cleanly into governed, scalable Azure/Databricks Lakehouse architectures — without breaking business continuity.
-    </p>
-    <div class="grid md:grid-cols-2 gap-6">
-      <div class="glass rounded-2xl p-6">
-        <h3 class="text-lg font-semibold text-white mb-4"><i class="fa-solid fa-database text-slate-400 mr-2"></i>Legacy MSBI Foundation (12+ Yrs)</h3>
+  <section id="about" class="scroll-mt-24 py-14 px-6 max-w-7xl mx-auto">
+    <div class="mb-8">
+      <h2 class="text-2xl md:text-3xl font-bold text-white">MSBI-to-Cloud Modernization Specialist</h2>
+      <p class="text-slate-400 text-sm md:text-base max-w-4xl mt-2">
+        Enterprises run mission-critical MSBI (SSIS/SSAS/SSRS) and SQL Server warehouses. My strength is understanding legacy complexity and migrating it cleanly into governed, scalable Azure/Databricks Lakehouse architectures — without breaking business continuity.
+      </p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-5">
+      <div class="glass rounded-2xl p-5">
+        <h3 class="text-base font-semibold text-white mb-3"><i class="fa-solid fa-database text-slate-400 mr-2"></i>Legacy MSBI Foundation (12+ Yrs)</h3>
         <ul class="space-y-2 text-sm text-slate-300">
           <li>• SQL Server, T-SQL, Complex Stored Procedures & Performance Tuning</li>
           <li>• SSIS ETL Pipelines, SSAS Cubes (MDX), SSRS & Power BI (DAX)</li>
@@ -147,8 +175,8 @@
           <li>• Production Support, Incident Management & Client Delivery Governance</li>
         </ul>
       </div>
-      <div class="glass rounded-2xl p-6 border-sky-500/30">
-        <h3 class="text-lg font-semibold text-white mb-4"><i class="fa-solid fa-cloud-arrow-up text-sky-400 mr-2"></i>Modern Lakehouse Stack</h3>
+      <div class="glass rounded-2xl p-5">
+        <h3 class="text-base font-semibold text-white mb-3"><i class="fa-solid fa-cloud-arrow-up text-sky-400 mr-2"></i>Modern Lakehouse Stack</h3>
         <ul class="space-y-2 text-sm text-slate-300">
           <li>• Azure Data Factory (ADF), ADLS Gen2, Synapse & Integration Runtime</li>
           <li>• Databricks, PySpark, Delta Lake & Medallion Architecture (Bronze/Silver/Gold)</li>
@@ -160,24 +188,24 @@
   </section>
 
   <!-- Tech Stack -->
-  <section id="stack" class="py-20 px-6 bg-slate-900/30 border-y border-slate-800/80">
-    <div class="max-w-6xl mx-auto">
-      <h2 class="text-3xl font-bold text-white mb-8">Technical Arsenal</h2>
-      <div class="grid md:grid-cols-4 gap-6">
-        <div class="glass rounded-xl p-5">
-          <h4 class="font-semibold text-sky-400 mb-3 text-sm uppercase">Microsoft BI (MSBI)</h4>
+  <section id="stack" class="scroll-mt-24 py-14 px-6 bg-slate-900/30 border-y border-slate-800/80">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-bold text-white mb-6">Technical Arsenal</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="glass rounded-xl p-4">
+          <h4 class="font-semibold text-sky-400 mb-2 text-xs uppercase tracking-wider">Microsoft BI (MSBI)</h4>
           <p class="text-sm text-slate-300 leading-relaxed">SQL Server • T-SQL • SSIS • SSAS • SSRS • Power BI • DAX • MDX</p>
         </div>
-        <div class="glass rounded-xl p-5">
-          <h4 class="font-semibold text-sky-400 mb-3 text-sm uppercase">Azure Data Platform</h4>
+        <div class="glass rounded-xl p-4">
+          <h4 class="font-semibold text-sky-400 mb-2 text-xs uppercase tracking-wider">Azure Data Platform</h4>
           <p class="text-sm text-slate-300 leading-relaxed">Azure Data Factory (ADF) • ADLS Gen2 • Synapse Analytics • Integration Runtime</p>
         </div>
-        <div class="glass rounded-xl p-5">
-          <h4 class="font-semibold text-sky-400 mb-3 text-sm uppercase">Databricks & Lakehouse</h4>
+        <div class="glass rounded-xl p-4">
+          <h4 class="font-semibold text-sky-400 mb-2 text-xs uppercase tracking-wider">Databricks & Lakehouse</h4>
           <p class="text-sm text-slate-300 leading-relaxed">Databricks • PySpark • Spark SQL • Delta Lake • Medallion Architecture • Unity Catalog</p>
         </div>
-        <div class="glass rounded-xl p-5">
-          <h4 class="font-semibold text-sky-400 mb-3 text-sm uppercase">Modern Engineering & AI</h4>
+        <div class="glass rounded-xl p-4">
+          <h4 class="font-semibold text-sky-400 mb-2 text-xs uppercase tracking-wider">Modern Engineering & AI</h4>
           <p class="text-sm text-slate-300 leading-relaxed">Python • dbt • Apache Airflow • Incremental ETL • Embeddings • Vector DBs • GenAI Readiness</p>
         </div>
       </div>
@@ -185,22 +213,24 @@
   </section>
 
   <!-- Projects -->
-  <section id="projects" class="py-20 px-6 max-w-6xl mx-auto">
-    <h2 class="text-3xl font-bold text-white mb-2">Featured Engineering Projects</h2>
-    <p class="text-slate-400 mb-10">Enterprise-grade architecture demonstrations mapped to Banking & Legacy MSBI Modernization.</p>
+  <section id="projects" class="scroll-mt-24 py-14 px-6 max-w-7xl mx-auto">
+    <div class="mb-6">
+      <h2 class="text-2xl md:text-3xl font-bold text-white">Featured Engineering Projects</h2>
+      <p class="text-slate-400 text-sm mt-1">Enterprise-grade architecture demonstrations mapped to Banking & Legacy MSBI Modernization.</p>
+    </div>
 
-    <div class="grid md:grid-cols-2 gap-6">
-      <div class="glass rounded-2xl p-6 hover:border-sky-500/50 transition flex flex-col justify-between">
+    <div class="grid md:grid-cols-2 gap-5">
+      <div class="glass rounded-2xl p-5 flex flex-col justify-between">
         <div>
-          <div class="flex items-center justify-between mb-3">
+          <div class="flex items-center justify-between mb-2.5">
             <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-sky-500/10 text-sky-400 border border-sky-500/30">Banking Domain</span>
             <span class="text-xs text-slate-400">Featured Repo</span>
           </div>
-          <h3 class="text-xl font-bold text-white mb-2">Banking Customer 360 & Loan Risk Lakehouse</h3>
+          <h3 class="text-lg font-bold text-white mb-2">Banking Customer 360 & Loan Risk Lakehouse</h3>
           <p class="text-sm text-slate-300 mb-4">
             End-to-end migration of legacy MSBI (SSIS/SQL Server) customer & loan pipelines into Azure Databricks Medallion Architecture. Includes SCD Type 2 dimensions, PII masking, DPD delinquency marts, and Power BI executive dashboard.
           </p>
-          <div class="flex flex-wrap gap-2 text-xs text-slate-300 mb-4">
+          <div class="flex flex-wrap gap-1.5 text-xs text-slate-300 mb-4">
             <span class="px-2 py-1 bg-slate-800 rounded">ADF</span>
             <span class="px-2 py-1 bg-slate-800 rounded">ADLS Gen2</span>
             <span class="px-2 py-1 bg-slate-800 rounded">Databricks</span>
@@ -214,17 +244,17 @@
         </a>
       </div>
 
-      <div class="glass rounded-2xl p-6 hover:border-sky-500/50 transition flex flex-col justify-between">
+      <div class="glass rounded-2xl p-5 flex flex-col justify-between">
         <div>
-          <div class="flex items-center justify-between mb-3">
+          <div class="flex items-center justify-between mb-2.5">
             <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">MSBI Modernization</span>
             <span class="text-xs text-slate-400">Featured Repo</span>
           </div>
-          <h3 class="text-xl font-bold text-white mb-2">Legacy SSIS / MSBI → Cloud Modernization Accelerator</h3>
+          <h3 class="text-lg font-bold text-white mb-2">Legacy SSIS / MSBI → Cloud Modernization Accelerator</h3>
           <p class="text-sm text-slate-300 mb-4">
             Metadata-driven Azure Data Factory framework + PySpark transformation patterns to convert complex T-SQL stored procedures, SSIS packages, and SSAS logic into scalable cloud pipelines with automated data quality gates.
           </p>
-          <div class="flex flex-wrap gap-2 text-xs text-slate-300 mb-4">
+          <div class="flex flex-wrap gap-1.5 text-xs text-slate-300 mb-4">
             <span class="px-2 py-1 bg-slate-800 rounded">ADF</span>
             <span class="px-2 py-1 bg-slate-800 rounded">Python</span>
             <span class="px-2 py-1 bg-slate-800 rounded">SQL Server / SSIS</span>
@@ -240,163 +270,213 @@
   </section>
 
   <!-- Experience -->
-  <section id="experience" class="py-20 px-6 bg-slate-900/30 border-y border-slate-800/80">
-    <div class="max-w-4xl mx-auto">
-      <h2 class="text-3xl font-bold text-white mb-10">Professional Experience</h2>
-      <div class="space-y-8 border-l-2 border-sky-500/40 pl-6">
-        <div class="relative">
-          <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-sky-400 border-4 border-slate-950"></div>
-          <span class="text-xs font-semibold text-sky-400 uppercase">Apr 2026 – Present</span>
-          <h3 class="text-xl font-bold text-white mt-1">Manager – Data & Analytics</h3>
-          <p class="text-sm text-slate-400 mb-2">Capgemini • Mumbai, India</p>
-          <p class="text-sm text-slate-300">Leading enterprise data engineering, BI, and data warehousing initiatives; driving legacy MSBI-to-cloud modernization, Azure/Databricks architecture, and delivery governance.</p>
+  <section id="experience" class="scroll-mt-24 py-14 px-6 bg-slate-900/30 border-y border-slate-800/80">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-8">
+      <!-- Left Summary Column -->
+      <div class="lg:col-span-4 space-y-4">
+        <h2 class="text-2xl md:text-3xl font-bold text-white">Professional Experience</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          12+ years of progressive delivery across Banking Product Implementation, Enterprise ETL/BI Consulting, and Data Engineering Leadership.
+        </p>
+        <div class="glass rounded-xl p-4 space-y-2 text-sm">
+          <p class="text-xs uppercase tracking-wider text-sky-400 font-semibold">Core Domain Impact</p>
+          <p class="text-slate-300"><strong>Healthcare:</strong> CSL Healthcare BIC Program (Capgemini) — Client Appreciation Award.</p>
+          <p class="text-slate-300"><strong>Banking:</strong> FinCRAFT PACS & ITFAS DUKI Migration (Nelito) — Great Work Done Award.</p>
+          <p class="text-slate-300"><strong>Enterprise BI:</strong> SSIS/SSAS/Power BI data warehouse delivery & production stabilization.</p>
         </div>
-        <div class="relative">
-          <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-600 border-4 border-slate-950"></div>
-          <span class="text-xs font-semibold text-slate-400 uppercase">Jul 2021 – Mar 2026</span>
-          <h3 class="text-xl font-bold text-white mt-1">Senior Consultant</h3>
-          <p class="text-sm text-slate-400 mb-2">Capgemini • CSL Healthcare – BIC Program</p>
-          <p class="text-sm text-slate-300">Delivered enterprise BI & data warehousing solutions using SQL Server, SSIS, SSAS, and Power BI for a global healthcare program; received Client Appreciation recognition.</p>
-        </div>
-        <div class="relative">
-          <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-600 border-4 border-slate-950"></div>
-          <span class="text-xs font-semibold text-slate-400 uppercase">Nov 2020 – Jul 2021</span>
-          <h3 class="text-xl font-bold text-white mt-1">SQL Developer</h3>
-          <p class="text-sm text-slate-400 mb-2">Stratosphere IT Services • India</p>
-          <p class="text-sm text-slate-300">Developed SSIS ETL pipelines for data extraction, transformation, and loading across enterprise warehouse layers.</p>
-        </div>
-        <div class="relative">
-          <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-600 border-4 border-slate-950"></div>
-          <span class="text-xs font-semibold text-slate-400 uppercase">Sep 2019 – Oct 2020</span>
-          <h3 class="text-xl font-bold text-white mt-1">SQL Developer</h3>
-          <p class="text-sm text-slate-400 mb-2">Randstad • India</p>
-          <p class="text-sm text-slate-300">Built and supported SSIS packages and SQL Server data warehouse loading processes with performance optimization.</p>
-        </div>
-        <div class="relative">
-          <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-600 border-4 border-slate-950"></div>
-          <span class="text-xs font-semibold text-slate-400 uppercase">Jul 2015 – Jul 2019</span>
-          <h3 class="text-xl font-bold text-white mt-1">Customer Support Engineer – Product Implementation</h3>
-          <p class="text-sm text-slate-400 mb-2">Nelito Systems Ltd • India</p>
-          <p class="text-sm text-slate-300">Executed banking product implementation & migration (FinCRAFT PACS / ITFAS DUKI); awarded "Great Work Done" for migration excellence.</p>
+      </div>
+
+      <!-- Right Timeline Column -->
+      <div class="lg:col-span-8">
+        <div class="space-y-5 border-l-2 border-sky-500/40 pl-5">
+          <div class="relative glass rounded-xl p-4">
+            <div class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-sky-400 border-4 border-slate-950"></div>
+            <span class="text-xs font-semibold text-sky-400 uppercase">Apr 2026 – Present</span>
+            <h3 class="text-lg font-bold text-white mt-0.5">Manager – Data & Analytics</h3>
+            <p class="text-xs text-slate-400 mb-1.5">Capgemini • Mumbai, India</p>
+            <p class="text-sm text-slate-300">Leading enterprise data engineering, BI, and data warehousing initiatives; driving legacy MSBI-to-cloud modernization, Azure/Databricks architecture, and delivery governance.</p>
+          </div>
+
+          <div class="relative glass rounded-xl p-4">
+            <div class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-slate-600 border-4 border-slate-950"></div>
+            <span class="text-xs font-semibold text-slate-400 uppercase">Jul 2021 – Mar 2026</span>
+            <h3 class="text-lg font-bold text-white mt-0.5">Senior Consultant</h3>
+            <p class="text-xs text-slate-400 mb-1.5">Capgemini • CSL Healthcare – BIC Program</p>
+            <p class="text-sm text-slate-300">Delivered enterprise BI & data warehousing solutions using SQL Server, SSIS, SSAS, and Power BI for a global healthcare program; received Client Appreciation recognition.</p>
+          </div>
+
+          <div class="relative glass rounded-xl p-4">
+            <div class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-slate-600 border-4 border-slate-950"></div>
+            <span class="text-xs font-semibold text-slate-400 uppercase">Nov 2020 – Jul 2021</span>
+            <h3 class="text-lg font-bold text-white mt-0.5">SQL Developer</h3>
+            <p class="text-xs text-slate-400 mb-1.5">Stratosphere IT Services • India</p>
+            <p class="text-sm text-slate-300">Developed SSIS ETL pipelines for data extraction, transformation, and loading across enterprise warehouse layers.</p>
+          </div>
+
+          <div class="relative glass rounded-xl p-4">
+            <div class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-slate-600 border-4 border-slate-950"></div>
+            <span class="text-xs font-semibold text-slate-400 uppercase">Sep 2019 – Oct 2020</span>
+            <h3 class="text-lg font-bold text-white mt-0.5">SQL Developer</h3>
+            <p class="text-xs text-slate-400 mb-1.5">Randstad • India</p>
+            <p class="text-sm text-slate-300">Built and supported SSIS packages and SQL Server data warehouse loading processes with performance optimization.</p>
+          </div>
+
+          <div class="relative glass rounded-xl p-4">
+            <div class="absolute -left-[27px] top-5 w-3.5 h-3.5 rounded-full bg-slate-600 border-4 border-slate-950"></div>
+            <span class="text-xs font-semibold text-slate-400 uppercase">Jul 2015 – Jul 2019</span>
+            <h3 class="text-lg font-bold text-white mt-0.5">Customer Support Engineer – Product Implementation</h3>
+            <p class="text-xs text-slate-400 mb-1.5">Nelito Systems Ltd • India</p>
+            <p class="text-sm text-slate-300">Executed banking product implementation & migration (FinCRAFT PACS / ITFAS DUKI); awarded "Great Work Done" for migration excellence.</p>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Certifications & Education -->
-  <section id="credentials" class="py-20 px-6 max-w-6xl mx-auto">
-    <h2 class="text-3xl font-bold text-white mb-8">Certifications, Education & Awards</h2>
-    <div class="grid md:grid-cols-2 gap-10">
+  <!-- Certifications, Education & Awards -->
+  <section id="credentials" class="scroll-mt-24 py-14 px-6 max-w-7xl mx-auto">
+    <div class="mb-8">
+      <h2 class="text-2xl md:text-3xl font-bold text-white">Certifications, Education & Awards</h2>
+      <p class="text-slate-400 text-sm mt-1">Verified Microsoft & Anthropic credentials, education, and enterprise delivery recognition.</p>
+    </div>
 
-      <!-- Left Column: Certifications with Images -->
-      <div>
-        <h3 class="text-xl font-semibold text-sky-400 mb-5"><i class="fa-solid fa-certificate mr-2"></i>Verified Certifications</h3>
-        <div class="space-y-6">
-
-          <!-- AZ-900 -->
-          <div class="glass rounded-xl p-5 border-sky-500/30">
-            <div class="flex items-start justify-between gap-2">
-              <div>
-                <p class="font-semibold text-white">Microsoft Certified: Azure Fundamentals (AZ-900)</p>
-                <p class="text-xs text-slate-400 mt-1">Microsoft • Issued Sep 2026</p>
-                <p class="text-xs text-emerald-400 mt-1">Credential ID: B7138606CB7E0E1C</p>
-              </div>
-              <span class="text-xs px-2 py-1 rounded bg-emerald-500/20 text-emerald-300 shrink-0">Azure</span>
+    <!-- Verified Certifications 3-Column Compact Grid -->
+    <div class="mb-10">
+      <h3 class="text-lg font-semibold text-sky-400 mb-4"><i class="fa-solid fa-certificate mr-2"></i>Verified Certifications <span class="text-xs text-slate-400 font-normal">(Click any certificate to zoom)</span></h3>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- AZ-900 -->
+        <div class="glass rounded-xl p-4 flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-2">
+              <p class="font-semibold text-white text-sm">Microsoft Certified: Azure Fundamentals (AZ-900)</p>
+              <span class="text-[10px] px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 shrink-0">Azure</span>
             </div>
-            <img src="assets/certs/az900-cert.png" alt="Microsoft Certified Azure Fundamentals AZ-900 Certificate" class="mt-4 rounded-lg border border-slate-700 w-full bg-white p-1" />
+            <p class="text-xs text-slate-400">Microsoft • Issued Sep 2026</p>
+            <p class="text-xs text-emerald-400 mt-0.5">Credential ID: B7138606CB7E0E1C</p>
+            <img src="assets/certs/az900-cert.png" alt="AZ-900 Certificate" class="cert-thumb mt-3 border border-slate-700" onclick="openCertModal('assets/certs/az900-cert.png', 'Microsoft Certified: Azure Fundamentals (AZ-900)')" />
           </div>
+          <p class="text-[11px] text-slate-400 mt-2">Cloud concepts, Azure architecture, security, governance & management.</p>
+        </div>
 
-          <!-- Claude Certified Associate -->
-          <div class="glass rounded-xl p-5">
-            <div class="flex items-start justify-between gap-2">
-              <div>
-                <p class="font-semibold text-white">Claude Certified Associate – Foundations</p>
-                <p class="text-xs text-slate-400 mt-1">Anthropic • Issued Dec 2026 • Expires Dec 2027</p>
-                <p class="text-xs text-slate-300 mt-2">GenAI, prompt engineering & AI-assisted data foundations.</p>
-              </div>
-              <span class="text-xs px-2 py-1 rounded bg-sky-500/20 text-sky-300 shrink-0">AI / GenAI</span>
+        <!-- Claude -->
+        <div class="glass rounded-xl p-4 flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-2">
+              <p class="font-semibold text-white text-sm">Claude Certified Associate – Foundations</p>
+              <span class="text-[10px] px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 shrink-0">AI / GenAI</span>
             </div>
-            <img src="assets/certs/claude-cert.png" alt="Claude Certified Associate Foundations Certificate" class="mt-4 rounded-lg border border-slate-700 w-full bg-white p-1" />
+            <p class="text-xs text-slate-400">Anthropic • Issued Dec 2026 • Expires Dec 2027</p>
+            <p class="text-xs text-slate-300 mt-0.5">GenAI, prompt engineering & AI-assisted data foundations.</p>
+            <img src="assets/certs/claude-cert.png" alt="Claude Certified Associate Certificate" class="cert-thumb mt-3 border border-slate-700" onclick="openCertModal('assets/certs/claude-cert.png', 'Claude Certified Associate – Foundations')" />
           </div>
+          <p class="text-[11px] text-slate-400 mt-2">Enterprise AI readiness, prompt engineering & analytics workflows.</p>
+        </div>
 
-          <!-- Power BI -->
-          <div class="glass rounded-xl p-5">
-            <div class="flex items-start justify-between gap-2">
-              <div>
-                <p class="font-semibold text-white">Microsoft Certified: Power BI Data Analyst Associate</p>
-                <p class="text-xs text-slate-400 mt-1">Microsoft • Issued Mar 2025</p>
-                <p class="text-xs text-emerald-400 mt-1">Credential ID: 50A9BBE7A9B9A447</p>
-              </div>
-              <span class="text-xs px-2 py-1 rounded bg-amber-500/20 text-amber-300 shrink-0">BI</span>
+        <!-- Power BI -->
+        <div class="glass rounded-xl p-4 flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-2">
+              <p class="font-semibold text-white text-sm">Microsoft Certified: Power BI Data Analyst Associate</p>
+              <span class="text-[10px] px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 shrink-0">BI</span>
             </div>
-            <img src="assets/certs/powerbi-cert.png" alt="Microsoft Power BI Data Analyst Associate Certificate" class="mt-4 rounded-lg border border-slate-700 w-full bg-white p-1" />
+            <p class="text-xs text-slate-400">Microsoft • Issued Mar 2025</p>
+            <p class="text-xs text-emerald-400 mt-0.5">Credential ID: 50A9BBE7A9B9A447</p>
+            <img src="assets/certs/powerbi-cert.png" alt="Power BI Data Analyst Associate Certificate" class="cert-thumb mt-3 border border-slate-700" onclick="openCertModal('assets/certs/powerbi-cert.png', 'Microsoft Certified: Power BI Data Analyst Associate')" />
           </div>
-
-          <div class="glass rounded-xl p-5 border-sky-500/30">
-            <p class="font-semibold text-sky-400">In Progress: DP-203 & Databricks Data Engineer Associate</p>
-            <p class="text-xs text-slate-400 mt-1">Targeting advanced modern cloud data engineering validation</p>
-          </div>
-
+          <p class="text-[11px] text-slate-400 mt-2">Data modeling, DAX measures, dashboard design & enterprise BI.</p>
         </div>
       </div>
 
-      <!-- Right Column: Education & Awards -->
-      <div>
-        <h3 class="text-xl font-semibold text-sky-400 mb-5"><i class="fa-solid fa-graduation-cap mr-2"></i>Education & Awards</h3>
-        <div class="space-y-4">
-          <div class="glass rounded-xl p-5">
-            <p class="font-semibold text-white">B.Sc. Information Technology (Grade A)</p>
-            <p class="text-xs text-slate-400 mt-1">Mumbai University • 2011 – 2014</p>
-            <p class="text-xs text-slate-300 mt-2">Secured 1st Rank in 5th Semester T.Y.I.T.; active in academic & technical events.</p>
-          </div>
-          <div class="glass rounded-xl p-5">
-            <p class="font-semibold text-white">Client Appreciation Award</p>
-            <p class="text-xs text-slate-400 mt-1">Capgemini • Production Support & Delivery Excellence</p>
-            <p class="text-xs text-slate-300 mt-2">Recognized for ownership, issue resolution, and client stakeholder trust.</p>
-          </div>
-          <div class="glass rounded-xl p-5">
-            <p class="font-semibold text-white">Great Work Done Award</p>
-            <p class="text-xs text-slate-400 mt-1">Nelito Systems Ltd • Banking Migration</p>
-            <p class="text-xs text-slate-300 mt-2">Awarded for ITFAS DUKI Project migration & FinCRAFT PACS implementation.</p>
-          </div>
+      <!-- In Progress Strip -->
+      <div class="glass rounded-xl p-4 mt-4 border-sky-500/30 flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <p class="font-semibold text-sky-400 text-sm">In Progress: Microsoft DP-203 & Databricks Data Engineer Associate</p>
+          <p class="text-xs text-slate-400">Targeting advanced modern cloud data engineering validation.</p>
+        </div>
+        <span class="text-xs px-2.5 py-1 rounded-full bg-sky-500/10 text-sky-300 border border-sky-500/30">Upcoming</span>
+      </div>
+    </div>
+
+    <!-- Education & Awards 3-Column Horizontal Grid -->
+    <div>
+      <h3 class="text-lg font-semibold text-sky-400 mb-4"><i class="fa-solid fa-graduation-cap mr-2"></i>Education & Awards</h3>
+      <div class="grid md:grid-cols-3 gap-5">
+        <div class="glass rounded-xl p-4">
+          <p class="font-semibold text-white text-sm">B.Sc. Information Technology (Grade A)</p>
+          <p class="text-xs text-slate-400 mt-1">Mumbai University • 2011 – 2014</p>
+          <p class="text-xs text-slate-300 mt-2">Secured 1st Rank in 5th Semester T.Y.I.T.; active in academic & technical events.</p>
+        </div>
+        <div class="glass rounded-xl p-4">
+          <p class="font-semibold text-white text-sm">Client Appreciation Award</p>
+          <p class="text-xs text-slate-400 mt-1">Capgemini • Production Support & Delivery Excellence</p>
+          <p class="text-xs text-slate-300 mt-2">Recognized for ownership, issue resolution, and client stakeholder trust.</p>
+        </div>
+        <div class="glass rounded-xl p-4">
+          <p class="font-semibold text-white text-sm">Great Work Done Award</p>
+          <p class="text-xs text-slate-400 mt-1">Nelito Systems Ltd • Banking Migration</p>
+          <p class="text-xs text-slate-300 mt-2">Awarded for ITFAS DUKI Project migration & FinCRAFT PACS implementation.</p>
         </div>
       </div>
-
     </div>
   </section>
 
   <!-- Contact -->
-  <section id="contact" class="py-20 px-6 max-w-4xl mx-auto text-center">
-    <div class="glass rounded-3xl p-10 glow">
-      <h2 class="text-3xl font-bold text-white mb-3">Ready for Global Data Engineering Leadership</h2>
-      <p class="text-slate-300 mb-8 max-w-xl mx-auto">
+  <section id="contact" class="scroll-mt-24 py-14 px-6 max-w-5xl mx-auto text-center">
+    <div class="glass rounded-2xl p-8 glow">
+      <h2 class="text-2xl md:text-3xl font-bold text-white mb-2">Ready for Global Data Engineering Leadership</h2>
+      <p class="text-sm md:text-base text-slate-300 mb-6 max-w-2xl mx-auto">
         Open to Senior / Lead Data Engineer, Data Architect, or Analytics Manager roles in <strong>India, UAE (Dubai), Germany, Netherlands, Ireland & UK</strong>.
       </p>
-      <div class="flex flex-wrap justify-center gap-4">
-        <a href="mailto:abhishekrai2112@gmail.com" class="bg-sky-600 hover:bg-sky-500 text-white px-6 py-3 rounded-xl font-semibold transition">
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="mailto:abhishekrai2112@gmail.com" class="bg-sky-600 hover:bg-sky-500 text-white px-5 py-2.5 rounded-xl font-semibold transition text-sm">
           <i class="fa-solid fa-envelope mr-2"></i>Email Me
         </a>
-        <button onclick="navigator.clipboard.writeText('abhishekrai2112@gmail.com'); this.innerText='Copied!'" class="glass hover:border-sky-500/50 px-6 py-3 rounded-xl font-semibold transition">
+        <button onclick="navigator.clipboard.writeText('abhishekrai2112@gmail.com'); this.innerText='Copied!'" class="glass px-5 py-2.5 rounded-xl font-semibold transition text-sm">
           <i class="fa-regular fa-copy mr-2 text-sky-400"></i>Copy Email
         </button>
-        <a href="https://www.linkedin.com/in/abhishek-omnarayan-rai-318931183" target="_blank" class="glass hover:border-sky-500/50 px-6 py-3 rounded-xl font-semibold transition">
+        <a href="https://www.linkedin.com/in/abhishek-omnarayan-rai-318931183" target="_blank" class="glass px-5 py-2.5 rounded-xl font-semibold transition text-sm">
           <i class="fa-brands fa-linkedin mr-2 text-sky-400"></i>LinkedIn
         </a>
       </div>
-      <p class="text-xs text-slate-400 mt-6">
+      <p class="text-xs text-slate-400 mt-5">
         Based in Mumbai, India • Open to India & International Relocation (Visa Sponsorship Required for UAE/EU/UK) • 90-Day Notice Period
       </p>
     </div>
   </section>
 
-  <footer class="border-t border-slate-800/80 py-6 text-center text-xs text-slate-500">
+  <footer class="border-t border-slate-800/80 py-5 text-center text-xs text-slate-500">
     © 2026 Abhishek Omnarayan Rai — Senior Data Engineer, MSBI & Azure Databricks Specialist. Built for global opportunities.
   </footer>
+
+  <!-- Certificate Lightbox Modal -->
+  <div id="certModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-4" onclick="closeCertModal()">
+    <div class="max-w-4xl w-full glass rounded-2xl p-4" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between mb-3">
+        <h4 id="certModalTitle" class="text-sm md:text-base font-semibold text-white"></h4>
+        <button onclick="closeCertModal()" class="text-slate-300 hover:text-white text-xl px-2">&times;</button>
+      </div>
+      <img id="certModalImg" src="" alt="Certificate Full View" class="w-full max-h-[75vh] object-contain bg-white rounded-lg p-2" />
+    </div>
+  </div>
 
   <script>
     const menuBtn = document.getElementById('menuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
     menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+    function openCertModal(src, title) {
+      const modal = document.getElementById('certModal');
+      document.getElementById('certModalImg').src = src;
+      document.getElementById('certModalTitle').innerText = title;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCertModal() {
+      const modal = document.getElementById('certModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
   </script>
 </body>
 </html>
